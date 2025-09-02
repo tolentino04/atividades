@@ -1,0 +1,41 @@
+@charset "UTF-8";
+
+.cores{
+
+    margin-bottom: 5px;
+    font-weight: bold;
+    
+}
+
+.cor1{
+    background-color: tomato;
+    
+}
+
+.cor2{
+    background-color: orange;
+}
+
+.cor3{
+    background-color: dodgerblue;
+}
+
+.cor4{
+    background-color: mediumseagreen;
+}
+
+.cor5{
+    background-color: gray;
+}
+
+.cor6{
+    background-color: slateblue;
+}
+
+.cor7{
+    background-color: violet;
+}
+
+.cor8{
+    background-color: lightblue;
+}

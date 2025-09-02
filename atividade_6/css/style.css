@@ -1,0 +1,23 @@
+@charset "UTF-8";
+
+
+
+
+.conteudo{
+  width: 1000px; 
+  height: 10px;
+  margin-left: auto; 
+  margin-right: auto;
+  background-color: lightblue; 
+  padding:20px 40px 50px 50px;
+  border: 2px solid black;
+  text-align: left;
+
+
+}
+body{
+  background-color: white;
+}
+header{ 
+    text-align: center;
+}

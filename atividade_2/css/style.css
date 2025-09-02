@@ -1,0 +1,50 @@
+@charset "UTF-8";
+
+header{
+    background-color: #8a8a8a;
+    color: aliceblue;
+    padding: 2px 0px;
+    text-align: center;
+    font-size: 12px;
+
+}
+.conteudo-livro {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.livro {
+    margin-bottom: 30px;
+}
+
+.linha-superior {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.titulo {
+    font-weight: bold;
+    font-size: 18px;
+    color: red;
+}
+
+h3, h4 {
+    margin: 0;
+    color: blue;
+}
+
+p {
+    margin-top: 0;
+    line-height: 1.5;
+    color: #8a8a8a;
+}
+
+.resumo p {
+    color:#8a8a8a;
+    cursor: pointer;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
